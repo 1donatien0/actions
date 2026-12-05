@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Kotlin et Android Studio",
+    "description": "Installation d'Android Studio, premier écran Jetpack Compose et bases du langage Kotlin.",
+    "pages": [
+        "introduction"
+    ]
+}
