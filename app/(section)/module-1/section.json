@@ -5,6 +5,7 @@
     "pages": [
         "introduction",
         "android-studio",
-        "bases-kotlin"
+        "bases-kotlin",
+        "labo-01"
     ]
 }
