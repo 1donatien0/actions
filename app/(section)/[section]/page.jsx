@@ -9,14 +9,23 @@ import styles from './page.module.css'
 
 export async function generateStaticParams() {
     let sections = await getSections();
-    
-    return sections
+
+    let params = sections
         .filter((section) => !section.disabled)
         .map((section) => ({ section: section.slug }));
+
+    if (params.length === 0) {
+        return [{ section: 'vide' }];
+    }
+
+    return params;
 }
 
 export async function generateMetadata({params}) {
     const { section: slug } = await params;
+    if (slug === 'vide') {
+        return { title: 'Développement Android' };
+    }
     let section = await getSectionBySlug(slug);
     let index = slug.substring(appConfig.sectionName.length + 1)
 
@@ -28,6 +37,9 @@ export async function generateMetadata({params}) {
 
 export default async function Section({params}) {
     const { section: slug } = await params;
+    if (slug === 'vide') {
+        return <p>Les modules arrivent au fil du cours.</p>;
+    }
     let section = await getSectionBySlug(slug);
     let groups = await getGroups();
     let index = slug.substring(appConfig.sectionName.length + 1)

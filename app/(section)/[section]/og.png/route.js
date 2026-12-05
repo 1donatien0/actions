@@ -9,6 +9,9 @@ export { generateStaticParams } from '../page';
 
 export async function GET(request, { params }) {
     const { section: slug } = await params;
+    if (slug === 'vide') {
+        return createOGImage('Cours', appConfig.title);
+    }
     let section = await getSectionBySlug(slug);
     let index = slug.substring(appConfig.sectionName.length + 1)
 
