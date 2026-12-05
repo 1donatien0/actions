@@ -1,0 +1,6 @@
+{ 
+    "$schema": "../../../model/group.schema.json",
+    "label": "Évaluations formatives",
+    "title": "Évaluations formatives",
+    "description": "Des liens vers chaque évaluation formative de ce site."
+}

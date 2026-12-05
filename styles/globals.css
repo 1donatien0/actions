@@ -1,0 +1,74 @@
+html {
+    line-height: 1.5;
+    font-family: var(--font-open-sans);
+    font-size: 16px;
+    color: var(--text-color);
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-montserrat);
+    font-weight: 700;
+    line-height: 1;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin: 0 0 .8em;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin: 0 0 .4rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+a, a:link, a:visited, a:focus, a:hover, a:active {
+    color: inherit;
+}
+
+table {
+    width: 100%;
+}
+
+sup {
+    vertical-align: super;
+    font-size: 0.6em;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  -webkit-appearance:none;
+}
+
+input[type="search"]:focus {
+    outline: none;
+}
+
+.resizing * {
+    transition: none !important;
+}
+
+/* Accessibilité (WCAG 2.2 AA) */
+footer img {
+    filter: var(--logo-filter);
+}
+
+:focus-visible {
+    outline: 3px solid var(--link-accent-color);
+    outline-offset: 2px;
+}

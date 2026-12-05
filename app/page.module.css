@@ -1,0 +1,59 @@
+.text {
+    margin-bottom: 3rem;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 0;
+    margin: 0 0 0 -4rem;
+    list-style-type: none;
+}
+
+.list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin: 0;
+}
+
+.list .description {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: .5rem;
+}
+
+.list .description .link {
+    border: none;
+}
+
+.list .description h2 {
+    border-bottom: 2px solid var(--text-color);
+    padding-bottom: 1px;
+    font-size: 1.1rem;
+}
+
+.list .description p {
+    font-size: 0.8rem;
+}
+
+.list .disabled {
+    color: var(--disabled-text-color);
+}
+
+.list .disabled > :first-child {
+    background-color: var(--bubble-disabled-bg-color);
+    color: var(--bubble-disabled-text-color);
+}
+
+.list .disabled h2 {
+    cursor: not-allowed;
+}
+
+@media (min-width: 640px){
+    .list {
+        margin-left: 0;
+    }
+}
