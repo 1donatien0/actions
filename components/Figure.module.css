@@ -1,0 +1,23 @@
+.figure {
+    max-width: 60rem;
+    margin: 0 auto 1.5rem;
+}
+
+.image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--bordered-box-border-color);
+}
+
+.caption {
+    margin-top: .5rem;
+    font-size: .9rem;
+    text-align: center;
+}
+
+.source {
+    display: block;
+    color: var(--disabled-text-color);
+    font-size: .8rem;
+}
