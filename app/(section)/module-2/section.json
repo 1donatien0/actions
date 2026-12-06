@@ -3,6 +3,7 @@
     "title": "Fondements de Jetpack Compose",
     "description": "Fonctions composables, modificateurs, prévisualisation, mises en page avec Column, Row et Box, et ressources.",
     "pages": [
-        "introduction"
+        "introduction",
+        "composables"
     ]
 }
