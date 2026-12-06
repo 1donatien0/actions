@@ -5,6 +5,7 @@
     "pages": [
         "introduction",
         "composables",
-        "mises-en-page"
+        "mises-en-page",
+        "labo-03"
     ]
 }
