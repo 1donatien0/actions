@@ -180,9 +180,8 @@ fun CarteProfilSombrePreview() {
             </p>
             <Figure
                 src={imgPanneauApercu}
-                alt="Éditeur d'Android Studio en mode Split : le code de plusieurs fonctions Preview à gauche, et à droite deux vignettes du même composable, l'une en thème clair, l'autre en thème sombre."
-                caption="Le code à gauche, les aperçus à droite."
-                width="32rem" />
+                alt="Éditeur d'Android Studio en mode Split. À gauche, le code d'une fonction d'aperçu annotée @Preview ; à droite, une grille de vignettes du même écran. En haut à droite, les boutons Code, Split et Design."
+                caption="Le code à gauche, les vignettes d'aperçu à droite." />
         </section>
 
         <section>
