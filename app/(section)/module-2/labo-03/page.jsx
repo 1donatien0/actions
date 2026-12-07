@@ -68,9 +68,9 @@ export default function Page() {
             </p>
             <Figure
                 src={imgPanneauApercu}
-                alt="Éditeur d'Android Studio en mode Split : le code de plusieurs fonctions Preview à gauche, et à droite deux vignettes du même composable."
-                caption="Deux aperçus du même composable, côte à côte avec le code."
-                width="32rem" />
+                alt="Éditeur d'Android Studio en mode Split. À gauche, le code de CarteProfil et de ses fonctions @Preview ; à droite, deux vignettes : CarteProfilPreview en thème clair, avec « Léa Tremblay » et « Programmation », puis la version Sombre. En haut à droite, le bouton Split est activé."
+                caption="Deux fonctions @Preview, deux vignettes : c'est ce que votre capture doit montrer avec CarteTache."
+                source="Android Studio, projet d'exemple du cours" />
         </section>
 
         <section>
