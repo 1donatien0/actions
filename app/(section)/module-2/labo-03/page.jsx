@@ -68,8 +68,9 @@ export default function Page() {
             </p>
             <Figure
                 src={imgPanneauApercu}
-                alt="Éditeur d'Android Studio en mode Split. À gauche, le code d'une fonction d'aperçu annotée @Preview ; à droite, une grille de vignettes du même écran. En haut à droite, les boutons Code, Split et Design."
-                caption="Le mode Split : chaque fonction @Preview donne une vignette à droite du code." />
+                alt="Éditeur d'Android Studio en mode Split : le code de plusieurs fonctions Preview à gauche, et à droite deux vignettes du même composable."
+                caption="Deux aperçus du même composable, côte à côte avec le code."
+                width="32rem" />
         </section>
 
         <section>
