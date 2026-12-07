@@ -112,21 +112,24 @@ if (details) {
                 <IC>data class</IC>, on le remplace par une copie modifiée avec <IC>copy()</IC>.
             </p>
             <CodeBlock language="kotlin">{
-`val taches = remember {
-    mutableStateListOf(
-        Tache(1, "Lire le chapitre 3"),
-        Tache(2, "Faire le labo 5")
-    )
-}
+`@Composable
+fun ListeTaches() {
+    val taches = remember {
+        mutableStateListOf(
+            Tache(1, "Lire le chapitre 3"),
+            Tache(2, "Faire le labo 5")
+        )
+    }
 
-fun basculer(t: Tache) {
-    val i = taches.indexOf(t)
-    taches[i] = t.copy(terminee = !t.terminee)
-}
+    fun basculer(t: Tache) {
+        val i = taches.indexOf(t)
+        taches[i] = t.copy(terminee = !t.terminee)
+    }
 
-Column {
-    taches.forEach { t ->
-        LigneTache(t, onBasculer = { basculer(t) })
+    Column {
+        taches.forEach { t ->
+            LigneTache(t, onBasculer = { basculer(t) })
+        }
     }
 }`
 }</CodeBlock>

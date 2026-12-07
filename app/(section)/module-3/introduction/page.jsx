@@ -89,7 +89,10 @@ export default function Page() {
                 <li>utiliser la délégation <IC>by</IC> pour lire et écrire l'état ;</li>
                 <li>saisir du texte avec <IC>OutlinedTextField</IC> et choisir le bon clavier ;</li>
                 <li>appliquer la remontée d'état (<em>state hoisting</em>) ;</li>
-                <li>distinguer un composable avec état d'un composable sans état.</li>
+                <li>distinguer un composable avec état d'un composable sans état ;</li>
+                <li>modifier une liste d'état avec <IC>mutableStateListOf</IC> et <IC>copy()</IC> ;</li>
+                <li>conserver une saisie à la rotation avec <IC>rememberSaveable</IC> ;</li>
+                <li>afficher une erreur de saisie avec <IC>isError</IC> et <IC>supportingText</IC>.</li>
             </ul>
             <ColoredBox title="Rappel du module 2">
                 Les composables et les modificateurs ; <IC>Column</IC>, <IC>Row</IC> et <IC>Box</IC> ;

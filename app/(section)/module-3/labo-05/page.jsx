@@ -26,7 +26,9 @@ export default function Page() {
                 Ce laboratoire se fait en classe, pendant les 45 dernières minutes de la séance. Le projet de départ
                 s'appelle <IC>labo05-taches-etat</IC> : ouvrez-le avec <strong>File › Open</strong> et vérifiez qu'il
                 compile avant de commencer. Les notions utiles sont dans les notes sur
-                l'<Link href="/module-3/etat">état et la recomposition</Link>.
+                l'<Link href="/module-3/etat">état et la recomposition</Link>. Pour <IC>rememberSaveable</IC>, utilisé par
+                le <IC>Switch</IC>, voyez les notes sur la <Link href="/module-3/saisie">saisie, la remontée d'état
+                et la rotation</Link>.
             </p>
         </section>
 
