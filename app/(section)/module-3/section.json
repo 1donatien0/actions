@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "État et interactions",
+    "description": "État et recomposition, remember et mutableStateOf, événements, listes d'état, saisie de texte, remontée d'état, rotation et validation.",
+    "pages": [
+        "introduction"
+    ]
+}
