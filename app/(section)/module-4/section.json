@@ -4,6 +4,7 @@
     "description": "Listes paresseuses avec LazyColumn, clés stables, en-têtes collants, puis Scaffold, TopAppBar, bouton flottant, grille, dialogue et Snackbar.",
     "pages": [
         "introduction",
-        "listes"
+        "listes",
+        "material"
     ]
 }
