@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Navigation",
+    "description": "Navigation Compose : NavController, NavHost et pile de retour, routes typées, arguments, flèche de retour et barre de navigation Material 3.",
+    "pages": [
+        "introduction"
+    ]
+}
