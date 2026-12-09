@@ -3,6 +3,7 @@
     "title": "Architecture MVVM",
     "description": "Couches d'une application, ViewModel et UiState exposé par un StateFlow, flux unidirectionnel, dépôt, combine et stateIn, fabrique de ViewModel et tests unitaires.",
     "pages": [
-        "introduction"
+        "introduction",
+        "viewmodel"
     ]
 }
