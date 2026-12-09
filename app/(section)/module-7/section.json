@@ -3,6 +3,7 @@
     "title": "Persistance des données",
     "description": "Choisir où garder les données, base Room avec entité, DAO et KSP, Database Inspector, préférences avec DataStore, et un état combiné dans le ViewModel.",
     "pages": [
-        "introduction"
+        "introduction",
+        "room"
     ]
 }
