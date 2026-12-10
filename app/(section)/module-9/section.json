@@ -1,0 +1,8 @@
+{
+    "$schema": "../../../model/section.schema.json",
+    "title": "Intentions et permissions",
+    "description": "Intentions explicites et implicites, partage, courriel, agenda et Web, lancement sans plantage, permissions à l'exécution, notifications et sélecteur de photos.",
+    "pages": [
+        "introduction"
+    ]
+}
