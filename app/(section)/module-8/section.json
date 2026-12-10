@@ -4,6 +4,7 @@
     "description": "Requêtes HTTP et JSON, Retrofit et kotlinx.serialization, états de chargement et d'erreur, API Open Library, @SerialName, images réseau avec Coil et Network Inspector.",
     "pages": [
         "introduction",
-        "retrofit"
+        "retrofit",
+        "recherche-coil"
     ]
 }
