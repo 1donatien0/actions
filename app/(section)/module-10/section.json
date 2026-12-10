@@ -4,6 +4,7 @@
     "description": "Pyramide des tests, tests unitaires avec une fausse API, coroutines en test, tests d'interface Compose, variantes debug et release, identité, R8, signature et Google Play.",
     "pages": [
         "introduction",
-        "tests"
+        "tests",
+        "publication"
     ]
 }
