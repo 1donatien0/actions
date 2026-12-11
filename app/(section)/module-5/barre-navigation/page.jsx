@@ -2,7 +2,10 @@ import Link from "next/link";
 
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgBarreOnglets from "@/public/img/module-5/barre-onglets-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -102,6 +105,12 @@ NavigationBar {
                 L'icône a une <IC>contentDescription</IC> nulle parce que le libellé, juste en dessous, dit déjà
                 la même chose : TalkBack ne lit ainsi l'onglet qu'une seule fois.
             </ColoredBox>
+            <Figure
+                src={imgBarreOnglets}
+                alt="Aperçu d'une barre de navigation à trois onglets : Catalogue, avec une icône de livre ouvert, Auteurs, avec une icône de personnes, et À propos, avec une icône d'information. L'onglet Catalogue est sélectionné : son icône est sur une pastille colorée et son libellé est en gras."
+                caption="La NavigationBar : une icône et un libellé par onglet, et une pastille sur l'onglet courant."
+                source="Android Studio, projet d'exemple du cours"
+                width="32rem" />
         </section>
 
         <section>

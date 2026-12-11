@@ -1,6 +1,9 @@
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgBarreRetour from "@/public/img/module-5/barre-retour-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -158,6 +161,12 @@ fun AppTaches() {
     }
 )`
 }</CodeBlock>
+            <Figure
+                src={imgBarreRetour}
+                alt="Aperçu d'une TopAppBar : une flèche pointant vers la gauche, puis le titre « Détail de la tâche »."
+                caption="La flèche de retour dans le navigationIcon de la TopAppBar."
+                source="Android Studio, projet d'exemple du cours"
+                width="32rem" />
         </section>
     </>
 }
