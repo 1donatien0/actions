@@ -1,7 +1,10 @@
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
 import Kbd from "@/components/KeyboardKey";
+
+import imgValidation from "@/public/img/module-3/validation-annee-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -133,6 +136,11 @@ OutlinedTextField(
     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
 )`
 }</CodeBlock>
+            <Figure
+                src={imgValidation}
+                alt="Deux aperçus du champ Année de publication. À gauche, la valeur 1998 : le contour est bleu. À droite, la valeur 1200 : le contour et l'étiquette sont rouges, et le message « Entrez une année entre 1450 et 2026 » s'affiche sous le champ."
+                caption="Une année valide, puis une année hors limites. Pour la capture, chaque aperçu commence avec une valeur déjà saisie."
+                source="Android Studio, projet d'exemple du cours" />
         </section>
 
         <section>

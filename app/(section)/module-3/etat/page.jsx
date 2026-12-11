@@ -1,6 +1,10 @@
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgCompteur from "@/public/img/module-3/compteur-apercu.jpg";
+import imgCheckboxSwitch from "@/public/img/module-3/checkbox-switch-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -79,6 +83,12 @@ fun Compteur() {
                 <IC>androidx.compose.runtime.setValue</IC>. Si Android Studio souligne <IC>by</IC> en rouge,
                 c'est presque toujours qu'il en manque un.
             </ColoredBox>
+            <Figure
+                src={imgCompteur}
+                alt="Aperçu du composable Compteur : le texte « Clics : 3 » en grand, puis deux boutons arrondis, « − » et « + »."
+                caption="Le compteur dans l'aperçu, en mode interactif, après trois clics sur « + »."
+                source="Android Studio, projet d'exemple du cours"
+                width="24rem" />
         </section>
 
         <section>
@@ -102,6 +112,12 @@ if (details) {
     Text("Échéance : vendredi")
 }`
 }</CodeBlock>
+            <Figure
+                src={imgCheckboxSwitch}
+                alt="Aperçu : une case cochée, le texte « Réviser l'état » et un Switch activé à droite. En dessous, le texte « Échéance : vendredi » est apparu."
+                caption="La case cochée et le Switch activé : le if affiche l'échéance."
+                source="Android Studio, projet d'exemple du cours"
+                width="36rem" />
         </section>
 
         <section>
