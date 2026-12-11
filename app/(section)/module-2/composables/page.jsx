@@ -188,15 +188,16 @@ fun CarteProfilSombrePreview() {
         <section>
             <h2>Le mode interactif</h2>
             <p>
-                Survolez une vignette d'aperçu, puis cliquez sur l'icône <strong>Start Interactive Mode</strong>.
-                Vous pouvez alors cliquer et saisir du texte directement dans l'aperçu. L'autre icône déploie
-                l'aperçu sur l'émulateur.
+                Cliquez sur le bouton <strong>⋮</strong>, en haut à droite d'une vignette d'aperçu, puis choisissez
+                <strong>Start Interactive Mode</strong>. Vous pouvez alors cliquer et saisir du texte directement dans
+                l'aperçu. Le choix <strong>Run Preview</strong>, juste en dessous, déploie l'aperçu sur l'émulateur.
             </p>
             <Figure
                 src={imgModeInteractif}
-                alt="Vignette d'aperçu nommée BigText, avec deux icônes en haut à droite. L'infobulle de la première indique Start interactive mode."
-                caption="L'icône du mode interactif, au-dessus de la vignette."
-                width="36rem" />
+                alt="Vignette CarteProfilPreview avec « Léa Tremblay » et « Programmation ». Le menu du bouton ⋮ est ouvert : Start UI Check Mode, Start Interactive Mode (en surbrillance), Run Preview, puis les actions d'IA."
+                caption="Le menu ⋮ de la vignette : le mode interactif et le déploiement sur l'émulateur."
+                source="Android Studio, projet d'exemple du cours"
+                width="40rem" />
         </section>
 
         <section>
@@ -207,9 +208,9 @@ fun CarteProfilSombrePreview() {
             </p>
             <Figure
                 src={imgApercuVersCode}
-                alt="Vignette d'aperçu d'un champ de texte avec l'étiquette Label et la valeur Hello ; l'étiquette est encadrée, car elle a été sélectionnée d'un clic."
-                caption="Un élément sélectionné dans l'aperçu."
-                width="40rem" />
+                alt="Mode Split. Dans la vignette, le texte « Programmation » est encadré en bleu après un clic ; à gauche, le curseur est placé sur la ligne 34, le Text qui affiche programme."
+                caption="Un clic sur « Programmation » dans l'aperçu place le curseur sur le Text correspondant."
+                source="Android Studio, projet d'exemple du cours" />
         </section>
     </>
 }
