@@ -65,7 +65,7 @@ export default function Page() {
                 src={imgLancerTests}
                 alt="Menu ouvert depuis la flèche verte de la marge de ExercicesTest.kt : Run, Debug, Run with Coverage et Modify Run Configuration. Le sous-menu de Run propose ExercicesTest."
                 caption="Le menu de la flèche verte, dans la marge de la classe de test."
-                source="Capture d'écran d'Android Studio, solution du laboratoire 2"
+                source="Android Studio, solution du laboratoire 2"
                 width="44rem" />
         </section>
 
@@ -80,7 +80,7 @@ export default function Page() {
                 src={imgResultatsTests}
                 alt="La fenêtre Run d'Android Studio après l'exécution de ExercicesTest : le bandeau indique 8 tests passed et chacun des huit tests a une coche verte."
                 caption="La fenêtre Run après l'exécution des tests : les huit tests sont verts."
-                source="Capture d'écran d'Android Studio, solution du laboratoire 2"
+                source="Android Studio, solution du laboratoire 2"
                 width="44rem" />
         </section>
 

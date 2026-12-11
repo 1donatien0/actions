@@ -147,7 +147,7 @@ fun EcranTaches(vm: TachesViewModel = viewModel()) {
                 src={imgResultatsTests}
                 alt="La fenêtre Run d'Android Studio après l'exécution de ExercicesTest : le bandeau indique 8 tests passed et chacun des huit tests a une coche verte."
                 caption="La fenêtre des résultats : la même qu'au laboratoire 2."
-                source="Capture d'écran d'Android Studio, solution du laboratoire 2"
+                source="Android Studio, solution du laboratoire 2"
                 width="44rem" />
         </section>
     </>
