@@ -6,6 +6,7 @@ import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
 
 import imgNetwork from "@/public/img/module-8/network-inspector.jpg";
+import imgRechercheEtats from "@/public/img/module-8/recherche-etats-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -155,6 +156,12 @@ fun EcranRechercheContenu(
     }
 }`
 }</CodeBlock>
+            <Figure
+                src={imgRechercheEtats}
+                alt="Deux aperçus de l'écran de recherche avec le champ « Titre, auteur ou sujet ». À gauche, le champ est vide et le texte « Cherchez un livre par son titre ou son auteur. » s'affiche dessous. À droite, le champ contient « zzqxw » et le texte « Aucun livre trouvé. » s'affiche dessous."
+                caption="Deux états de l'écran : Accueil, avant la première recherche, et Aucun, quand la recherche ne trouve rien."
+                source="Android Studio, projet d'exemple du cours"
+                width="36rem" />
         </section>
 
         <section>

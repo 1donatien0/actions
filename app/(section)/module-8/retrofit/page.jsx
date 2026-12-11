@@ -1,6 +1,9 @@
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgErreurReseau from "@/public/img/module-8/erreur-reseau-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -170,6 +173,12 @@ class TachesViewModel(private val depot: TachesRepository) : ViewModel() {
                 Activez le mode avion sur l'émulateur, puis relancez le chargement : l'écran doit afficher le message
                 d'erreur et le bouton « Réessayer », sans planter.
             </ColoredBox>
+            <Figure
+                src={imgErreurReseau}
+                alt="Aperçu de l'état d'erreur : le message « Pas de connexion Internet », centré, et en dessous un bouton « Réessayer »."
+                caption="L'état Erreur : le message et le bouton qui rappelle charger()."
+                source="Android Studio, projet d'exemple du cours"
+                width="16rem" />
         </section>
     </>
 }
