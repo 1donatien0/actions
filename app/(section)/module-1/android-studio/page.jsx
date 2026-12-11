@@ -131,8 +131,10 @@ export default function Page() {
             </p>
             <Figure
                 src={imgConfiguration}
-                alt="Fenêtre New Project, étape de configuration, avec les champs Name, Package name, Save location, Language réglé sur Kotlin et Minimum SDK."
-                caption="La configuration du projet. La capture montre l'API 21 : choisissez l'API 26 pour le cours." />
+                alt="Fenêtre New Project, gabarit Empty Activity. Name : Labo01_Bonjour_1234567 ; Package name : com.collegelacite.bonjour ; Save location : un dossier AndroidStudioProjects ; Minimum SDK : API 26 (Oreo, Android 8.0), soit environ 99,1 % des appareils."
+                caption="La configuration du projet, avec un matricule fictif."
+                source="Android Studio, projet d'exemple du cours"
+                width="44rem" />
             <p>
                 Vous pouvez aussi ouvrir le projet de départ <IC>labo01-premier-projet</IC> avec
                 <strong> File › Open</strong>. Il compile déjà : lancez-le une fois avant de le modifier.
