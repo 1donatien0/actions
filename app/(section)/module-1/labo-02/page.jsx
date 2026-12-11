@@ -58,14 +58,15 @@ export default function Page() {
             <p>
                 Ouvrez <IC>ExercicesTest.kt</IC>, dans <strong>app › kotlin+java</strong>, sous le paquet marqué
                 <strong> (test)</strong>. Cliquez sur la flèche verte dans la marge, à côté du nom de la classe,
-                puis choisissez <strong>Run 'ExercicesTest'</strong>. Chaque test a aussi sa propre flèche :
+                puis choisissez <strong>Run › ExercicesTest</strong>. Chaque test a aussi sa propre flèche :
                 vous pouvez en lancer un seul.
             </p>
             <Figure
                 src={imgLancerTests}
-                alt="Menu ouvert depuis la flèche verte de la marge d'une classe de test, avec les choix Run, Debug et Profile, puis Modify Run Configuration."
+                alt="Menu ouvert depuis la flèche verte de la marge de ExercicesTest.kt : Run, Debug, Run with Coverage et Modify Run Configuration. Le sous-menu de Run propose ExercicesTest."
                 caption="Le menu de la flèche verte, dans la marge de la classe de test."
-                width="24rem" />
+                source="Capture d'écran d'Android Studio, solution du laboratoire 2"
+                width="44rem" />
         </section>
 
         <section>
@@ -77,8 +78,10 @@ export default function Page() {
             </p>
             <Figure
                 src={imgResultatsTests}
-                alt="Android Studio avec la fenêtre Run ouverte en bas. L'arbre des résultats indique 1 test échoué et 13 réussis ; chaque test a une coche verte ou une icône d'échec."
-                caption="La fenêtre Run après l'exécution des tests. La capture montre des tests instrumentés ; les nôtres s'affichent de la même façon." />
+                alt="La fenêtre Run d'Android Studio après l'exécution de ExercicesTest : le bandeau indique 8 tests passed et chacun des huit tests a une coche verte."
+                caption="La fenêtre Run après l'exécution des tests : les huit tests sont verts."
+                source="Capture d'écran d'Android Studio, solution du laboratoire 2"
+                width="44rem" />
         </section>
 
         <section>
