@@ -2,7 +2,10 @@ import Link from "next/link";
 
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgEntetes from "@/public/img/module-4/entetes-collants-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -106,6 +109,12 @@ fun LivresParGenre(livres: List<Livre>) {
                 Si Android Studio le signale, placez <IC>@OptIn(ExperimentalFoundationApi::class)</IC> sur
                 la fonction. Ce n'est pas une erreur de votre code.
             </ColoredBox>
+            <Figure
+                src={imgEntetes}
+                alt="Aperçu d'une liste de livres groupée par genre. Les en-têtes Science-fiction, Roman et Fantastique ont un fond bleu pâle ; sous chacun, des lignes avec le titre à gauche et l'auteur à droite, séparées par un trait fin."
+                caption="Trois groupes, trois en-têtes collants : en défilant, chaque en-tête reste en haut tant que son groupe est visible."
+                source="Android Studio, projet d'exemple du cours"
+                width="22rem" />
         </section>
 
         <section>

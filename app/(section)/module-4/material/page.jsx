@@ -2,7 +2,11 @@ import Link from "next/link";
 
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgScaffold from "@/public/img/module-4/scaffold-apercu.jpg";
+import imgDialogueSnackbar from "@/public/img/module-4/dialogue-snackbar-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -52,6 +56,12 @@ fun EcranTaches(taches: List<Tache>) {
                 <IC>TopAppBar</IC> est encore marquée expérimentale dans Material 3. Android Studio demande alors
                 <IC>@OptIn(ExperimentalMaterial3Api::class)</IC> sur la fonction : ce n'est pas une erreur de votre code.
             </ColoredBox>
+            <Figure
+                src={imgScaffold}
+                alt="Aperçu d'un écran Scaffold : la barre du haut « Mes tâches », une liste de quatre tâches avec une icône de corbeille chacune, et un bouton flottant + en bas à droite."
+                caption="Le Scaffold : la TopAppBar en haut, la liste au milieu, le FloatingActionButton en bas à droite."
+                source="Android Studio, projet d'exemple du cours"
+                width="22rem" />
         </section>
 
         <section>
@@ -127,6 +137,12 @@ fun EcranTaches(taches: SnapshotStateList<Tache>) {
                 et la <IC>Snackbar</IC> permet d'annuler. On retient la position de la tâche avant de la retirer,
                 pour la remettre exactement à sa place.
             </ColoredBox>
+            <Figure
+                src={imgDialogueSnackbar}
+                alt="Deux états du même écran. À gauche, un dialogue « Supprimer la tâche ? » indique que « Préparer le quiz » sera retirée de la liste, avec les boutons Annuler et Supprimer. À droite, la tâche a disparu et une Snackbar « Tâche supprimée » avec l'action Annuler s'affiche en bas."
+                caption="L'exemple en mode interactif : le dialogue de confirmation, puis la Snackbar après la suppression."
+                source="Android Studio, projet d'exemple du cours"
+                width="40rem" />
         </section>
 
         <section>
