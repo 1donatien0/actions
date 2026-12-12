@@ -144,8 +144,9 @@ android {
             </p>
             <Figure
                 src={imgAnalyser}
-                alt="APK Analyzer d'Android Studio : le nom du paquet, la version, la taille de l'APK et du téléchargement, puis la liste des fichiers, dont classes.dex, res et resources.arsc, avec leur taille et leur part du total."
-                caption="L'APK Analyzer : la part du code et des ressources." />
+                alt="APK Analyzer d'Android Studio sur l'APK release du projet d'exemple : taille de l'APK 736,5 Ko, taille du téléchargement 607,4 Ko. La liste des fichiers montre classes.dex, 557,6 Ko soit 90,7 % du téléchargement, puis lib, META-INF, resources.arsc, kotlin, assets, AndroidManifest.xml et res, avec leur taille."
+                caption="L'APK Analyzer sur un APK release réduit par R8 : le code de classes.dex occupe presque tout le téléchargement."
+                source="Android Studio, projet d'exemple du cours" />
         </section>
 
         <section>

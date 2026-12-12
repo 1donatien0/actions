@@ -4,6 +4,7 @@ import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
 
 import imgResultatsTests from "@/public/img/module-1/resultats-tests.jpg";
+import imgRapportTests from "@/public/img/module-10/rapport-tests-html.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -146,6 +147,12 @@ class EcranTachesTest {
                 caption="La fenêtre des résultats des tests, la même qu'aux laboratoires 2 et 11."
                 source="Android Studio, solution du laboratoire 2"
                 width="44rem" />
+            <Figure
+                src={imgRapportTests}
+                alt="Rapport HTML de Gradle pour la classe ExercicesTest : 8 tests, 0 échec, 0 ignoré, durée 0,019 s, et un encadré vert « 100% successful ». En dessous, le tableau des huit tests avec leur durée et le résultat « passed »."
+                caption="Le rapport HTML produit par ./gradlew testDebugUnitTest, ouvert dans un navigateur."
+                source="Rapport de tests Gradle, solution du laboratoire 2"
+                width="36rem" />
         </section>
     </>
 }
