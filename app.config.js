@@ -16,7 +16,7 @@ const vs = Object.fromEntries(Object.entries(vsBase).map(([cle, style]) => [
 
 const appConfig = {
     // À ajuster selon le compte GitHub qui hébergera le site
-    domain: 'https://1donatien0.github.io/actions',
+    domain: 'https://1donatien0.github.io/dev-android',
     title: 'Développement Android',
     description: 'Ce cours vous initie au développement d\'applications mobiles natives pour Android avec Kotlin et Jetpack Compose. Module par module, vous apprendrez à construire des interfaces, à gérer l\'état, à afficher des listes, à naviguer, à structurer l\'application, à conserver des données et à consommer une API REST. Le module 1 est une introduction. L\'examen 1 porte sur les modules 2 à 4, l\'examen 2 sur les modules 5 à 7 et l\'examen 3 sur les modules 8 à 10.',
     sectionName: 'module',
