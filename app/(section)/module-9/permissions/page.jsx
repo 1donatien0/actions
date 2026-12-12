@@ -6,6 +6,8 @@ import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
 
 import imgParcours from "@/public/img/module-9/parcours-permission.jpg";
+import imgPermission from "@/public/img/module-9/permission-notifications.jpg";
+import imgNotification from "@/public/img/module-9/notification-rappel.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -89,6 +91,12 @@ fun BoutonRappel(livre: Livre) {
                 <IC>ContextCompat.checkSelfPermission</IC>. Avant Android 13, la permission <IC>POST_NOTIFICATIONS</IC>
                 n'existe pas : les notifications sont alors toujours permises.
             </ColoredBox>
+            <Figure
+                src={imgPermission}
+                alt="Boîte de dialogue du système : une icône de cloche, puis la question « Autoriser Bibliothèque à vous envoyer des notifications? », avec les boutons « Autoriser » et « Ne pas autoriser »."
+                caption="La boîte de dialogue qu'affiche demanderPermission.launch(POST_NOTIFICATIONS), sur Android 13 et plus."
+                source="Émulateur Android, projet d'exemple du cours"
+                width="22rem" />
         </section>
 
         <section>
@@ -119,6 +127,12 @@ val notification = NotificationCompat.Builder(context, CANAL_RAPPELS)
 
 NotificationManagerCompat.from(context).notify(livre.id, notification)`
 }</CodeBlock>
+            <Figure
+                src={imgNotification}
+                alt="Volet des notifications d'Android. Sous les réglages rapides, une notification de l'application Bibliothèque, « Maintenant » : titre « Retour de livre », texte « Pensez à rendre « Le Survenant » ». En dessous, le bouton « Tout effacer »."
+                caption="La notification dans le volet : le nom de l'application, le titre et le texte définis avec NotificationCompat."
+                source="Émulateur Android, projet d'exemple du cours"
+                width="24rem" />
         </section>
 
         <section>

@@ -1,6 +1,9 @@
 import CodeBlock from "@/components/CodeBlock";
 import ColoredBox from "@/components/ColoredBox";
+import Figure from "@/components/Figure";
 import IC from "@/components/InlineCode";
+
+import imgPartage from "@/public/img/module-9/partage-apercu.jpg";
 
 /**
  * @type {import("next").Metadata}
@@ -45,6 +48,12 @@ export default function Page() {
     return Intent.createChooser(envoi, "Partager la tâche")
 }`
 }</CodeBlock>
+            <Figure
+                src={imgPartage}
+                alt="Feuille de partage d'Android en bas de l'écran. Titre : « Partage de texte ». Un encadré montre le texte « À faire : Réviser les intentions (échéance : vendredi) » avec un bouton pour le copier. En dessous, les applications proposées : Partage rapide, Messages, Gmail, Disque et Chrome."
+                caption="La feuille de partage du système. Elle affiche « Partage de texte » à la place du titre passé à createChooser."
+                source="Émulateur Android, projet d'exemple du cours"
+                width="24rem" />
         </section>
 
         <section>
